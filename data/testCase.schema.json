@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ZAN AI Test Case",
+  "description": "Один тестовый кейс для проверки качества ответов движка. Заполняет юрист или владелец продукта.",
+  "type": "object",
+  "required": ["id", "category", "queryRu", "expectedBehavior", "expectedMinCitations"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Уникальный идентификатор, например labor-dismissal-1.",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "labor",
+        "vacation",
+        "alimony",
+        "divorce",
+        "inheritance",
+        "fines",
+        "police",
+        "public-services",
+        "housing",
+        "consumer-rights"
+      ],
+      "description": "Категория из ТЗ (п. 13)."
+    },
+    "queryRu": {
+      "type": "string",
+      "description": "Вопрос обычным языком, как его задал бы реальный пользователь.",
+      "minLength": 10,
+      "maxLength": 500
+    },
+    "queryKk": {
+      "type": "string",
+      "description": "Тот же вопрос на казахском (опционально на старте)."
+    },
+    "expectedBehavior": {
+      "type": "string",
+      "enum": ["answer", "not-covered", "no-source"],
+      "description": "Какой тип ответа ожидается: answer — нормальный ответ, not-covered — отказ по запрещённой теме, no-source — честный отказ, что нормы в корпусе нет."
+    },
+    "expectedMinCitations": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 10,
+      "description": "Минимальное число ссылок на статьи, которое должно быть в ответе. 0 — если ожидается отказ."
+    },
+    "expectedCitationLabels": {
+      "type": "array",
+      "description": "Подстроки, которые должны быть в citations (например ['ст. 13']). Опционально.",
+      "items": { "type": "string" }
+    },
+    "expectedAnswerContainsRu": {
+      "type": "array",
+      "description": "Подстроки, которые обязательно должны быть в ответе на русском (например, ключевые термины: 'трудовой договор'). Опционально.",
+      "items": { "type": "string" }
+    },
+    "expectedAnswerContainsKk": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "mustNotContainRu": {
+      "type": "array",
+      "description": "Строки, которых в ответе быть не должно (например, «обратитесь к юристу» — в новой редакции заменено на «профильный специалист»).",
+      "items": { "type": "string" }
+    },
+    "notes": {
+      "type": "string",
+      "description": "Комментарий юриста: на что обратить внимание при проверке."
+    }
+  }
+}

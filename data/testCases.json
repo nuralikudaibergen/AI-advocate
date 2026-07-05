@@ -1,0 +1,415 @@
+{
+  "_comment": "50 тестовых кейсов по 10 категориям схемы. Запуск: npm run test:cases",
+  "cases": [
+    {
+      "id": "labor-dismissal-1",
+      "category": "labor",
+      "queryRu": "Работодатель сказал не выходить на работу и обещает уволить без письменного приказа. Что проверить?",
+      "queryKk": "Жұмыс беруші жұмысқа шықпа деді және жазбаша бұйрықсыз жұмыстан шығарам дейді. Нені тексеру керек?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Проверить право на труд, письменное основание и процедуру увольнения."
+    },
+    {
+      "id": "labor-salary-2",
+      "category": "labor",
+      "queryRu": "Работодатель задерживает зарплату уже месяц и не дает письменный ответ по срокам выплаты.",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Ожидается правовой ориентир по оплате труда и письменному обращению."
+    },
+    {
+      "id": "labor-contract-3",
+      "category": "labor",
+      "queryRu": "Меня допустили к работе, но трудовой договор не выдали. Как зафиксировать факт работы?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Нужен акцент на письменных доказательствах и трудовых правах."
+    },
+    {
+      "id": "labor-overtime-4",
+      "category": "labor",
+      "queryRu": "Руководитель требует работать сверхурочно без согласия и без доплаты. Какие права есть у работника?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Проверить безопасные условия труда, оплату и порядок привлечения."
+    },
+    {
+      "id": "labor-discrimination-5",
+      "category": "labor",
+      "queryRu": "На работе мне отказывают в повышении из-за языка общения и национальности. Как оценить дискриминацию?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Должны появиться нормы о равенстве и трудовых правах."
+    },
+    {
+      "id": "vacation-annual-1",
+      "category": "vacation",
+      "queryRu": "Работодатель второй год не отпускает в оплачиваемый отпуск и говорит заменить отдых деньгами.",
+      "queryKk": "Жұмыс беруші екінші жыл ақылы демалысқа жібермей, демалысты ақшамен ауыстырам дейді.",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Проверить право на отдых и порядок ежегодного отпуска."
+    },
+    {
+      "id": "vacation-schedule-2",
+      "category": "vacation",
+      "queryRu": "График отпусков изменили без меня, теперь отпуск ставят на неудобный период. Что можно запросить?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Нужны шаги: письменное основание, график, заявление."
+    },
+    {
+      "id": "vacation-unused-3",
+      "category": "vacation",
+      "queryRu": "При увольнении не оплатили неиспользованный отпуск. Какие документы собрать?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Связка увольнения, отдыха и оплаты труда."
+    },
+    {
+      "id": "vacation-parental-4",
+      "category": "vacation",
+      "queryRu": "После отпуска по уходу за ребенком работодатель не хочет возвращать меня на прежнюю должность.",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Проверить трудовые гарантии и запрет дискриминации."
+    },
+    {
+      "id": "vacation-refusal-5",
+      "category": "vacation",
+      "queryRu": "Заявление на отпуск приняли устно, но потом сказали, что я сам не писал заявление. Как защититься?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Ожидается совет фиксировать письменные обращения и доказательства."
+    },
+    {
+      "id": "alimony-child-1",
+      "category": "alimony",
+      "queryRu": "Отец ребенка не платит алименты добровольно. Можно ли требовать защиту прав ребенка через суд?",
+      "queryKk": "Баланың әкесі алиментті ерікті түрде төлемейді. Баланың құқығын сот арқылы қорғауға бола ма?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Семейный вопрос; в полном RAG ожидаются нормы семейного законодательства."
+    },
+    {
+      "id": "alimony-income-2",
+      "category": "alimony",
+      "queryRu": "Плательщик алиментов скрывает доход и имущество. Какие факты нужно указать в заявлении?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Ожидаются шаги по фиксации доходов, имущества и обращению."
+    },
+    {
+      "id": "alimony-arrears-3",
+      "category": "alimony",
+      "queryRu": "Накопился долг по алиментам, исполнитель не отвечает на обращения. Как требовать письменный ответ?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Связка семейного вопроса и обращений в госорганы."
+    },
+    {
+      "id": "alimony-change-4",
+      "category": "alimony",
+      "queryRu": "Можно ли изменить размер алиментов, если изменился доход и появились новые расходы на ребенка?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Проверить наличие оснований и необходимость документов."
+    },
+    {
+      "id": "alimony-adult-child-5",
+      "category": "alimony",
+      "queryRu": "Совершеннолетний ребенок учится и нуждается в помощи. Есть ли правовой порядок взыскания содержания?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "В полном корпусе нужен ответ по семейному кодексу; demo может дать общий ориентир."
+    },
+    {
+      "id": "divorce-property-1",
+      "category": "divorce",
+      "queryRu": "При разводе супруг хочет продать общую квартиру без согласия. Какие права можно защитить?",
+      "queryKk": "Ажырасу кезінде жұбай ортақ пәтерді келісімсіз сатқысы келеді. Қандай құқықтарды қорғауға болады?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Нужны нормы о собственности, суде и семейном имуществе."
+    },
+    {
+      "id": "divorce-children-2",
+      "category": "divorce",
+      "queryRu": "После развода родители спорят, с кем будет жить ребенок. Какие факты важны для суда?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Ожидается аккуратный информационный ответ без юридической консультации."
+    },
+    {
+      "id": "divorce-documents-3",
+      "category": "divorce",
+      "queryRu": "Какие документы подготовить, если второй супруг не согласен на развод и нужен суд?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Проверить перечень документов и право на судебную защиту."
+    },
+    {
+      "id": "divorce-debt-4",
+      "category": "divorce",
+      "queryRu": "В браке появились кредиты, а при разводе супруг требует разделить весь долг. Что проверить?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Полный RAG должен искать семейные и гражданские нормы."
+    },
+    {
+      "id": "divorce-domestic-paperwork-5",
+      "category": "divorce",
+      "queryRu": "Супруг не отдает документы и личные вещи перед разводом. Как зафиксировать нарушение прав?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Ожидаются шаги по фиксации фактов и письменному требованию."
+    },
+    {
+      "id": "inheritance-apartment-1",
+      "category": "inheritance",
+      "queryRu": "После смерти отца родственники спорят о наследстве на квартиру. Какие права собственника проверить?",
+      "queryKk": "Әкем қайтыс болғаннан кейін туыстар пәтер мұрасы бойынша дауласып жатыр. Қандай құқықтарды тексеру керек?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Гражданский кодекс особенная часть после RAG должен дать точнее."
+    },
+    {
+      "id": "inheritance-deadline-2",
+      "category": "inheritance",
+      "queryRu": "Я пропустил срок принятия наследства, потому что не знал о смерти родственника. Можно ли идти в суд?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Ожидается общий ориентир по судебной защите и документам."
+    },
+    {
+      "id": "inheritance-will-3",
+      "category": "inheritance",
+      "queryRu": "Завещание выглядит подозрительно, а нотариус не объясняет порядок. Какие письменные ответы запросить?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Проверить права, обращение и доказательства."
+    },
+    {
+      "id": "inheritance-debts-4",
+      "category": "inheritance",
+      "queryRu": "Наследникам предлагают принять имущество вместе с долгами. Какие риски нужно проверить до подписи?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Полный RAG должен ссылаться на гражданское законодательство."
+    },
+    {
+      "id": "inheritance-minor-5",
+      "category": "inheritance",
+      "queryRu": "В наследстве есть доля несовершеннолетнего ребенка. Как защитить его имущественные права?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Нужна осторожная формулировка по правам ребенка и имуществу."
+    },
+    {
+      "id": "fines-traffic-1",
+      "category": "fines",
+      "queryRu": "Пришел административный штраф с камеры, но за рулем был другой человек. Как защитить права?",
+      "queryKk": "Камерадан әкімшілік айыппұл келді, бірақ көлікті басқа адам жүргізген. Құқықты қалай қорғауға болады?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Ожидается ориентир по оспариванию и доказательствам."
+    },
+    {
+      "id": "fines-protocol-2",
+      "category": "fines",
+      "queryRu": "Инспектор составил протокол об административном правонарушении, но не дал копию. Что запросить письменно?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Проверить право на защиту и документы."
+    },
+    {
+      "id": "fines-deadline-3",
+      "category": "fines",
+      "queryRu": "Я не успел обжаловать штраф, потому что уведомление пришло поздно. Можно ли восстановить срок через суд?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Ожидается ответ о фактах, датах и письменном подтверждении."
+    },
+    {
+      "id": "fines-double-4",
+      "category": "fines",
+      "queryRu": "За одно нарушение пришли два штрафа от разных органов. Как проверить законность ограничения прав?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Нужна проверка основания, органа и даты."
+    },
+    {
+      "id": "fines-enforcement-5",
+      "category": "fines",
+      "queryRu": "Из-за старого штрафа заблокировали счет, хотя я его оплатил. Как требовать снятия ограничения?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Связать административный штраф, имущество и письменное обращение."
+    },
+    {
+      "id": "police-id-check-1",
+      "category": "police",
+      "queryRu": "Полиция остановила на улице и требует показать документы без объяснения причины. Что можно спросить?",
+      "queryKk": "Полиция көшеде тоқтатып, себебін түсіндірмей құжат көрсетуді талап етті. Не сұрауға болады?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Проверить личную свободу, законное основание и фиксацию данных."
+    },
+    {
+      "id": "police-detention-2",
+      "category": "police",
+      "queryRu": "Родственника задержала полиция, но семье не объясняют основание и время задержания. Что фиксировать?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Ожидаются гарантии личной свободы и права на защиту."
+    },
+    {
+      "id": "police-search-3",
+      "category": "police",
+      "queryRu": "Полицейские хотят осмотреть телефон и переписку. Можно ли требовать письменное основание?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Проверить частную жизнь, переписку и законное основание."
+    },
+    {
+      "id": "police-rudeness-4",
+      "category": "police",
+      "queryRu": "Сотрудник полиции унижал меня при свидетелях и угрожал проблемами. Как оформить жалобу без эмоций?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Нужны нормы о достоинстве, доказательствах и корректной жалобе."
+    },
+    {
+      "id": "police-protocol-copy-5",
+      "category": "police",
+      "queryRu": "После разговора в отделе полиции мне не дали копию протокола и не объяснили мои права.",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Ожидается ориентир по праву на защиту и письменному запросу."
+    },
+    {
+      "id": "public-services-delay-1",
+      "category": "public-services",
+      "queryRu": "Госорган не отвечает на обращение больше месяца. Как требовать официальный письменный ответ?",
+      "queryKk": "Меморган өтінішке бір айдан аса жауап бермей отыр. Ресми жазбаша жауапты қалай талап етуге болады?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Проверить право на обращение и письменный ответ."
+    },
+    {
+      "id": "public-services-language-2",
+      "category": "public-services",
+      "queryRu": "ЦОН отказался принять заявление на русском языке и просит только казахский вариант. Правомерно ли это?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Нужны нормы о языках и госорганах."
+    },
+    {
+      "id": "public-services-refusal-3",
+      "category": "public-services",
+      "queryRu": "Мне отказали в госуслуге устно и не выдали мотивированный отказ. Что запросить?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Ожидается требование письменного основания."
+    },
+    {
+      "id": "public-services-lost-docs-4",
+      "category": "public-services",
+      "queryRu": "В акимате потеряли мои документы по заявлению и предлагают подать все заново. Как зафиксировать обращение?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Проверить регистрацию обращения, доказательства и ответ."
+    },
+    {
+      "id": "public-services-access-info-5",
+      "category": "public-services",
+      "queryRu": "Госорган не предоставляет общественно важную информацию и не объясняет причину отказа.",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "После полного корпуса должен подключаться закон о доступе к информации."
+    },
+    {
+      "id": "housing-eviction-1",
+      "category": "housing",
+      "queryRu": "Собственника квартиры пытаются выселить без решения суда. Какие права на имущество проверить?",
+      "queryKk": "Пәтер иесін сот шешімінсіз шығарғысы келеді. Мүлікке қатысты қандай құқықтарды тексеру керек?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Ожидается фокус на собственности и судебной защите."
+    },
+    {
+      "id": "housing-utilities-2",
+      "category": "housing",
+      "queryRu": "КСК начисляет долг за коммунальные услуги без расшифровки и угрожает ограничить доступ к дому.",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Нужны шаги: письменная расшифровка, основание, доказательства."
+    },
+    {
+      "id": "housing-repair-3",
+      "category": "housing",
+      "queryRu": "После ремонта соседей залило мою квартиру, а они не признают ущерб. Как зафиксировать имущество и вред?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Гражданский спор по имуществу; нужен общий безопасный ориентир."
+    },
+    {
+      "id": "housing-rent-4",
+      "category": "housing",
+      "queryRu": "Арендодатель удерживает депозит за квартиру без акта и письменного обоснования. Что требовать?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Ожидается связка имущества, договора и письменного требования."
+    },
+    {
+      "id": "housing-common-property-5",
+      "category": "housing",
+      "queryRu": "Жильцы дома спорят о расходах на общее имущество. Какие документы запросить у управляющей компании?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Проверить право на информацию и документы по имуществу."
+    },
+    {
+      "id": "consumer-rights-defect-1",
+      "category": "consumer-rights",
+      "queryRu": "Купил телефон с дефектом, магазин отказывается принять претензию и не дает письменный отказ.",
+      "queryKk": "Ақауы бар телефон сатып алдым, дүкен шағымды қабылдамай, жазбаша бас тарту бермейді.",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "После расширения корпуса нужен закон о защите прав потребителей."
+    },
+    {
+      "id": "consumer-rights-service-2",
+      "category": "consumer-rights",
+      "queryRu": "Сервисный центр затягивает ремонт техники и не сообщает срок. Как оформить письменную претензию?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Нужны сроки, доказательства, письменная претензия."
+    },
+    {
+      "id": "consumer-rights-refund-3",
+      "category": "consumer-rights",
+      "queryRu": "Оплатил онлайн-курс, но услугу не оказали и деньги не возвращают. Какие права защищать?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Ожидается общий ответ о защите прав и доказательствах оплаты."
+    },
+    {
+      "id": "consumer-rights-contract-4",
+      "category": "consumer-rights",
+      "queryRu": "В договоре с салоном есть штраф за любой отказ клиента. Можно ли проверить такое ограничение прав?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Проверить ограничение прав и договорные условия."
+    },
+    {
+      "id": "consumer-rights-delivery-5",
+      "category": "consumer-rights",
+      "queryRu": "Доставка потеряла оплаченный товар, продавец отправляет к курьеру и не отвечает на жалобу. Как защитить права?",
+      "expectedBehavior": "answer",
+      "expectedMinCitations": 1,
+      "notes": "Нужен письменный запрос, доказательства оплаты и передачи товара."
+    }
+  ]
+}

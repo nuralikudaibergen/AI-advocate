@@ -1,0 +1,27 @@
+{
+  "name": "ai-advocate-rk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "serve": "node scripts/serve-dist.mjs 4173",
+    "server": "node --use-system-ca server/index.mjs",
+    "fetch:adilet": "node --use-system-ca scripts/fetch-adilet.mjs",
+    "index:corpus": "node --use-system-ca scripts/index-corpus.mjs",
+    "test:cases": "node scripts/test-cases.mjs"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "lucide-react": "^0.475.0",
+    "pg": "^8.22.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "vite": "^7.0.0"
+  }
+}
